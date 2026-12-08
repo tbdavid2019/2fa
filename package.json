@@ -68,6 +68,7 @@
   "license": "MIT",
   "overrides": {
     "cross-spawn": "7.1.1",
+    "glob": "14.0.6",
     "minimatch": "11.0.10",
     "tmp": "0.2.7"
   }
