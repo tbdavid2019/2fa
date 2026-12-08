@@ -67,7 +67,7 @@
   "author": "wuzf",
   "license": "MIT",
   "overrides": {
-    "minimatch": "11.0.1",
+    "minimatch": "11.0.10",
     "tmp": "0.2.7"
   }
 }
